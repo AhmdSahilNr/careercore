@@ -42,7 +42,7 @@ If a run is running long, alert screening is deferred, never employer mail.
 2. **Deterministic filters** (`filtered`, with the reason):
    - senior or experienced roles (Senior, Lead, Manager, or 2+ years required) unless intern or graduate;
    - on-site outside the Klang Valley with no remote option;
-   - owner feedback dislikes or constraints, e.g. mainly sales-target roles, pure QA script execution, Penang on-site;
+   - owner feedback dislikes or constraints, e.g. roles mainly measured on sales quota (consultative presales, solutions engineering and solutions consulting are not filtered as sales), pure QA script execution, Penang on-site;
    - confirmed closed.
    - **Unknown is not a reason to filter:** unknown duration, eligibility or duties stay in.
 3. **Personalised assessment** against the current `meta/profile`. Judge suitability from duties, not titles: unconventional titles with BA-type duties stay in. Assess eligibility separately (dates, duration, degree, CGPA, location, work rights); unknown stays unknown.

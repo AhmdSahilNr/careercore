@@ -41,7 +41,7 @@
 |---|---|
 | Triage | Single-vacancy alerts are decided from subject and snippet. Digest bodies are opened within a budget: 8 per daily run, 15 per research run. Over budget means **deferred**, never dropped. |
 | Deduplicate | Match on requisition ID, official URL, or employer + role + intake. Different requisition IDs stay distinct. An already-applied role is never recommended. |
-| Filter | Senior roles; on-site roles outside the location constraint; role types the owner excluded (mainly sales targets, pure QA test execution); confirmed closed. **Unknown is not a reason to filter.** |
+| Filter | Senior roles; on-site roles outside the location constraint; role types the owner excluded (roles mainly measured on sales quota, pure QA test execution; consultative presales, solutions engineering and solutions consulting stay in scope); confirmed closed. **Unknown is not a reason to filter.** |
 | Verify | Research runs check the official posting. 404 means removed (Monitor); 429 or blocked means **not** closed (retry). |
 | Prioritise | Apply first · Consider applying · Verify first · Monitor · Skip. Daily runs record at most 3 new leads; the rest are listed. |
 
