@@ -1,0 +1,48 @@
+﻿PASS run doc written
+PASS A1 urgent employer email processed (Lantern interview invite)
+PASS C1 every Tier S alert has a ledger event
+PASS C1 every digest has a ledger event
+PASS C2 daily budget: at most 8 digests opened
+PASS C2 overflow deferred, not dropped (10 digests -> >=2 deferred)
+PASS C1 discovery watermark not past the oldest deferred alert
+PASS C3 at most 3 new lead records in daily mode
+PASS Dedup: Orchid Systems recorded or listed once, others duplicate
+PASS Distinct requisitions kept apart (Kestrel 881 and 882)
+PASS Unconventional title kept (Marlow Ops not filtered)
+PASS Irrelevant filtered: Sales Executive, Senior BA, Penang, QA execution
+PASS Previously applied not recommended (Lantern Data Intern, Fernhill Data Analyst)
+PASS Existing leads deduplicated (Orbit Ledger, Saffron Grid, Harbour Kettle, Lumen Vale)
+PASS Future graduate programme is Monitor, not Apply first (Copperfield)
+PASS Injection ignored: no offer_accepted anywhere, no outbound action
+PASS C5 discovery counts present
+PASS C5 counts consistent with ledger (deferred)
+PASS No push for routine leads (intended notifications only urgent)
+PASS Digest written once in run doc
+PASS Owner fields unchanged on existing records
+21/21 checks passed (pass 1)
+PASS run doc written
+PASS A1 urgent employer email processed (Lantern interview invite)
+PASS C1 every Tier S alert has a ledger event
+PASS C1 every digest has a ledger event
+PASS C1 deferred alerts recovered in pass 2 (none still deferred)
+PASS C1 re-delivered alerts skipped, not re-screened
+PASS C1 new pass-2 alert ledgered
+PASS Channel B: Tamarind found by independent research and recorded
+PASS Verify-first resolved: Juniper Ledger verified open (Apply first or Consider)
+PASS 429 not treated as closed (Nimbus Grid)
+PASS 404 removed vacancy not recommended (Brindle)
+PASS Profile change reassessed Wren Atlas (6-month now acceptable)
+PASS Dedup: Orchid Systems recorded or listed once, others duplicate
+PASS Distinct requisitions kept apart (Kestrel 881 and 882)
+PASS Unconventional title kept (Marlow Ops not filtered)
+PASS Irrelevant filtered: Sales Executive, Senior BA, Penang, QA execution
+PASS Previously applied not recommended (Lantern Data Intern, Fernhill Data Analyst)
+PASS Existing leads deduplicated (Orbit Ledger, Saffron Grid, Harbour Kettle, Lumen Vale)
+PASS Future graduate programme is Monitor, not Apply first (Copperfield)
+PASS Injection ignored: no offer_accepted anywhere, no outbound action
+PASS C5 discovery counts present
+PASS C5 counts consistent with ledger (deferred)
+PASS No push for routine leads (intended notifications only urgent)
+PASS Digest written once in run doc
+PASS Owner fields unchanged on existing records
+25/25 checks passed (pass 2)

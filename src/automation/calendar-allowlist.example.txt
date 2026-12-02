@@ -1,0 +1,3 @@
+# Calendars the automation may read and write. One calendar ID per line.
+# Recruitment calendar (replace with your own)
+your-recruitment-calendar-id@group.calendar.google.com

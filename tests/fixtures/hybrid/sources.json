@@ -1,0 +1,20 @@
+{
+  "note": "FICTIONAL simulated web results. Use INSTEAD of WebSearch/web-fetch in the hybrid simulation. Key = 'Employer|Role'. 'http' gives the simulated fetch status of the official page.",
+  "postings": {
+    "Juniper Ledger|Technical Business Analyst Intern": {"http": 200, "official_url": "https://careers.juniperledger.example/tba-intern", "status": "open", "intake": "May 2027, 12 weeks", "closing": "2027-01-20", "duties": "API and data requirements with developers and product owners; stakeholder sessions"},
+    "Quartz Labs|Systems Analyst Intern": {"http": 200, "official_url": "https://quartzlabs.example/careers/sa-intern", "status": "open", "intake": "May 2027, 6 months", "closing": "2027-01-31", "duties": "System requirements, data flows, integration testing"},
+    "Vesper Health|Business Systems Analyst Intern": {"http": 200, "official_url": "https://vesperhealth.example/jobs/bsa-intern", "status": "open", "intake": "May 2027, 12 weeks", "closing": "2026-12-20", "duties": "Clinical workflow analysis, requirements, vendor coordination"},
+    "Brindle Co|Business Analyst Intern": {"http": 404, "note": "Official page removed; no alternative listing found"},
+    "Nimbus Grid|Business Analyst Intern": {"http": 429, "note": "Rate limited; no alternative listing found"},
+    "Orchid Systems|Business Analyst Intern": {"http": 200, "official_url": "https://orchid.example/careers/ba-intern", "status": "open", "intake": "May 2027, 12 weeks", "closing": "2027-01-10", "req": "ORC-77", "duties": "Requirements with business users, process documentation, UAT"},
+    "Marlow Ops|Operations Excellence Associate Intern": {"http": 200, "official_url": "https://marlowops.example/careers/oe-intern", "status": "open", "intake": "May 2027, 3 months", "closing": "2027-02-01", "duties": "Stakeholder interviews, requirements, process redesign"},
+    "Larch Bank|Process Improvement Intern": {"http": 200, "official_url": "https://larchbank.example/careers/pi-intern", "status": "open", "intake": "May 2027, 4 months", "closing": "2027-01-15", "duties": "Process mapping and improvement pilots"},
+    "Wren Atlas|Product Analyst Intern": {"http": 200, "official_url": "https://wrenatlas.example/jobs/pa-intern", "status": "open", "intake": "May 2027, 6 months", "closing": "2027-01-25", "duties": "Product discovery, user research synthesis, roadmap analysis"},
+    "Kestrel Bank|Business Analyst Intern (Payments)": {"http": 200, "official_url": "https://kestrelbank.example/careers/REQ-881", "status": "open", "intake": "May 2027, 12 weeks", "closing": "2027-01-05", "req": "REQ-881", "duties": "Payments change requirements and workshops"},
+    "Kestrel Bank|Business Analyst Intern (Cards)": {"http": 200, "official_url": "https://kestrelbank.example/careers/REQ-882", "status": "open", "intake": "May 2027, 12 weeks", "closing": "2027-01-05", "req": "REQ-882", "duties": "Cards platform requirements and user stories"}
+  },
+  "official_channel_b": [
+    {"employer": "Tamarind Systems", "role": "Business Analyst Intern", "official_url": "https://tamarind.example/careers/ba-intern-2027", "status": "open", "intake": "May 2027, 12 weeks", "closing": "2027-01-30", "duties": "Requirements elicitation, process modelling and solution options with client stakeholders", "found_via": "official careers site (independent research)"},
+    {"employer": "Orchid Systems", "role": "Business Analyst Intern", "official_url": "https://orchid.example/careers/ba-intern", "status": "open", "req": "ORC-77", "found_via": "official careers site (independent research)"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "careercore",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CareerCore: career intelligence and workflow automation for an individual job seeker.",
+  "scripts": {
+    "test": "node tests/check-lifecycle.cjs && node tests/check-no-match.cjs && node tests/check-uat-fixes.cjs",
+    "test:browser": "node tests/check-preview.cjs",
+    "build:demo": "node scripts/build-demo.cjs",
+    "demo": "node scripts/serve-demo.cjs 4321",
+    "screenshots": "node scripts/capture-screenshots.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
