@@ -53,7 +53,7 @@ flowchart TB
 |---|---|
 | Idempotency | Each processed email writes `ev-<messageId>`. Each alert writes `ev-alert-<messageId>`. Seen messages are skipped. |
 | Completeness | Every query is paged fully. If a page comes back saturated, the date range is split until no slice is saturated. Checkpoints advance only after complete paging. |
-| No dropped alerts | The discovery checkpoint stops at the oldest deferred alert. |
-| Concurrency | Lease lock (45 min) is acquired with a pinned write and released only by its holder. The dashboard header shows "Update running" while the lock is held. |
+| Deferred alerts | Alerts over a run's budget are marked deferred, and the discovery checkpoint stops at the oldest one so the next run picks them up. |
+| Concurrency | Lease lock (45 min) is acquired with a pinned write and released only by its holder. The dashboard header shows "Update running" while the lock is held. Writes are version-checked, so an owner edit made while a run is writing can be rejected as a conflict and may need re-applying. |
 | Calendar consistency | One event per reminder, keyed by a stable `rc-key`. Due-date changes move the event; completion marks it done. |
 | Late runs | A run serves the most recent scheduled slot, so a late catch-up processes the missed slot once instead of skipping it. |

@@ -3,7 +3,7 @@
 ### 1. A private database and dashboard instead of a spreadsheet with Gmail labels
 - **Alternatives:** keep a Google Sheet updated by a twice-weekly task plus Gmail labels; or a hosted web app.
 - **Decision:** a private Artifact database with a single-file dashboard as the single source of truth.
-- **Trade-off:** history, evidence and safe concurrent edits, with no server to run. In exchange it is tied to one account, so portability relies on export and restore.
+- **Trade-off:** history, evidence and version-checked writes that reject conflicting updates, with no server to run. In exchange an edit made while a run is writing may need re-applying, and the store is tied to one account, so portability relies on export and restore.
 
 ### 2. Scheduled desktop automation instead of a cloud service
 - **Alternatives:** a cloud function with API keys, or manual runs only.
@@ -22,5 +22,5 @@
 
 ### 5. Hybrid discovery with bounded budgets
 - **Alternatives:** read all alerts twice a week, or rely only on web research.
-- **Decision:** daily incremental alert screening within fixed budgets, with a ledger so nothing is silently dropped, plus Mon/Thu verification and research on uncovered employers. Employer email is always processed first.
+- **Decision:** daily incremental alert screening within fixed budgets, with a ledger that records the outcome of every screened alert, plus Mon/Thu verification and research on uncovered employers. Employer email is always processed first.
 - **Trade-off:** bounded processing per run; backlog is deferred to research runs, and limits are raised only with evidence.

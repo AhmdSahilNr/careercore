@@ -71,12 +71,12 @@ Decisions stay with the user: applying, replying and accepting or declining offe
 
 ## Why it is useful
 - **Less admin:** about 70% less time on routine job-search administration (20–25 minutes manually vs 5–10 minutes with CareerCore).
-- **Fewer missed commitments:** employer deadlines are extracted, labelled stated or estimated, and placed on the calendar.
-- **Fewer duplicate and irrelevant applications:** opportunities are checked against everything already tracked or applied for.
+- **Designed to reduce missed commitments:** employer deadlines are extracted, labelled stated or estimated, and placed on the calendar.
+- **Designed to reduce duplicate and irrelevant applications:** new opportunities are checked against records already tracked or applied for.
 - **Better decisions:** opportunities are ranked on responsibilities, learning potential and career fit, so the time saved goes into applications and interview preparation.
 
 ## My contribution
-I designed and directed CareerCore end to end and built it with AI coding assistants (Claude Code and Codex).
+I designed and directed CareerCore end to end; the implementation was built under my direction with AI coding assistants, Claude Code (Anthropic) and OpenAI Codex.
 - **Requirements:** defined the scope and guardrails: read-only email, all applications and replies kept with the user, one dedicated calendar, approval before production changes.
 - **Business rules:**
   - an evidence-based status lifecycle;
@@ -86,8 +86,8 @@ I designed and directed CareerCore end to end and built it with AI coding assist
 - **Process redesign:** replaced four separate tools with one workflow and scoped the calendar to genuine commitments.
 - **Exception handling:** ambiguous emails go to review, unknown employers become placeholders, owner-edited fields are protected, and instructions embedded in emails are ignored.
 - **Integration decisions:** Gmail read-only, one-way calendar sync, desktop scheduling instead of a hosted service, and a smaller model for daily runs.
-- **Opportunity discovery:** redesigned job-alert handling into daily incremental screening, with employer email always first and nothing silently dropped.
-- **Acceptance testing:** tested each release in a fictional environment, drove usability and data fixes, and approved every production release.
+- **Opportunity discovery:** redesigned job-alert handling into daily incremental screening, with employer email always first and alerts over the daily budget deferred to a later run instead of discarded.
+- **Acceptance testing:** personally tested the dashboard in a fictional TEST environment, reported the usability and data issues that were then fixed, and approved each production release. Automated regression and simulation testing was run by Claude and Codex.
 
 ## How it works
 ```mermaid
@@ -99,7 +99,7 @@ flowchart LR
   DB <--> UI[CareerCore dashboard]
   UI --> U([User decides and acts])
 ```
-Scheduled AI runs follow a written rulebook. Each email is processed once, runs are lock-protected, and calendar events are keyed to avoid duplicates.
+Scheduled AI runs follow a written rulebook. Emails are recorded by message ID so they are not processed twice, runs take a time-limited lock so two runs do not write at the same time, and calendar events are keyed to avoid duplicates.
 
 | Before | After |
 |---|---|
@@ -117,10 +117,10 @@ Scheduled AI runs follow a written rulebook. Each email is processed once, runs 
 - [Benefits and validation](docs/benefits-and-validation.md)
 
 ## Technologies
-- **AI automation:** Claude Code and Claude Desktop scheduled tasks.
+- **AI automation and implementation:** Claude Code and Claude Desktop scheduled tasks (Anthropic); OpenAI Codex.
 - **Integrations:** Gmail and Google Calendar connectors.
 - **Data and front end:** a private Artifact database; a single-file HTML, CSS and JavaScript dashboard.
-- **Testing:** Node.js regression suites and headless Microsoft Edge browser tests.
+- **Testing:** Node.js regression suites and headless Microsoft Edge browser tests, run by Claude and Codex; owner acceptance testing.
 - **Documentation and hosting:** Mermaid diagrams and GitHub Pages.
 
 ## Repository
