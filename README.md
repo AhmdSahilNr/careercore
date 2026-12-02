@@ -46,8 +46,15 @@ Decisions stay with the user: applying, replying and accepting or declining offe
 | Find jobs | My applications |
 |---|---|
 | ![Recommendations](assets/screenshots/recommendations.png) | ![Applications](assets/screenshots/applications.png) |
-| **Research briefing** | **Mobile, dark mode** |
-| ![Research briefing](assets/screenshots/briefing.png) | ![Mobile, dark theme](assets/screenshots/mobile-dark.png) |
+| **Research briefing** | **Dark mode** |
+| ![Research briefing](assets/screenshots/briefing.png) | ![Today in dark mode](assets/screenshots/today-dark.png) |
+
+<p align="center">
+  <img src="assets/screenshots/mobile-light.png" alt="CareerCore on mobile, light mode" width="250">
+  &nbsp;&nbsp;
+  <img src="assets/screenshots/mobile-dark.png" alt="CareerCore on mobile, dark mode" width="250">
+  <br><sub>Mobile, light and dark</sub>
+</p>
 
 ## Why it is useful
 - **Less admin:** about 70% less time on routine job-search administration (20–25 minutes manually vs 5–10 minutes with CareerCore).

@@ -14,10 +14,12 @@ const shots = [
   { name: 'today.png', route: '#today', width: 1440, height: 900, ready: '.action-row' },
   { name: 'recommendations.png', route: '#apply', width: 1440, height: 900, ready: '.recommendation-group' },
   { name: 'applications.png', route: '#active', width: 1440, height: 900, ready: '.record-row' },
-  { name: 'briefing.png', route: '#runs', width: 1440, height: 1000, ready: '.operations-briefings details',
+  { name: 'briefing.png', route: '#runs', width: 1440, height: 900, ready: '.operations-briefings details',
     prepare: `(()=>{const d=document.querySelector('.operations-briefings details[data-label="Latest research report"]');d.open=true;
       const top=d.getBoundingClientRect().top+scrollY-90;scrollTo(0,top)})()` },
-  { name: 'mobile-dark.png', route: '#today', width: 390, height: 844, mobile: true, ready: '.action-row', dark: true }
+  { name: 'today-dark.png', route: '#today', width: 1440, height: 900, ready: '.action-row', dark: true },
+  { name: 'mobile-light.png', route: '#today', width: 390, height: 780, mobile: true, ready: '.action-row' },
+  { name: 'mobile-dark.png', route: '#today', width: 390, height: 780, mobile: true, ready: '.action-row', dark: true }
 ];
 
 (async () => {
@@ -38,7 +40,12 @@ const shots = [
       await client.send('Emulation.setDeviceMetricsOverride', { width: shot.width, height: shot.height, deviceScaleFactor: 1, mobile: !!shot.mobile });
       await client.send('Page.navigate', { url: origin + shot.route });
       await waitFor(() => evaluate(`!!document.querySelector(${JSON.stringify(shot.ready)})`), shot.name);
-      await evaluate(`document.documentElement.dataset.theme=${JSON.stringify(shot.dark ? 'dark' : 'light')};scrollTo(0,0)`);
+      // Use the app's own saved theme so the theme button label matches the mode shown.
+      await evaluate(`localStorage.setItem('recruitment-control:theme',${JSON.stringify(shot.dark ? 'dark' : 'light')})`);
+      await client.send('Page.reload', {});
+      await new Promise(resolve => setTimeout(resolve, 300));
+      await waitFor(() => evaluate(`!!document.querySelector(${JSON.stringify(shot.ready)})&&document.documentElement.dataset.theme===${JSON.stringify(shot.dark ? 'dark' : 'light')}`), shot.name + ' theme');
+      await evaluate('scrollTo(0,0)');
       if (shot.prepare) await evaluate(shot.prepare);
       await new Promise(resolve => setTimeout(resolve, 400));
       const image = await client.send('Page.captureScreenshot', { format: 'png' });
