@@ -43,11 +43,24 @@ Decisions stay with the user: applying, replying and accepting or declining offe
 | Deadline management | Reminders escalate as dates approach; genuine employer commitments sync one-way to a dedicated Google Calendar. |
 | Decision support | A Today view of what needs attention, opportunity and application views, and formatted daily and research briefings. |
 
-| Find jobs | My applications |
-|---|---|
-| ![Recommendations](assets/screenshots/recommendations.png) | ![Applications](assets/screenshots/applications.png) |
-| **Research briefing** | **Dark mode** |
-| ![Research briefing](assets/screenshots/briefing.png) | ![Today in dark mode](assets/screenshots/today-dark.png) |
+<table>
+  <tr>
+    <th width="50%">Find jobs</th>
+    <th width="50%">My applications</th>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/recommendations.png" alt="Recommended opportunities" width="100%"></td>
+    <td width="50%"><img src="assets/screenshots/applications.png" alt="Application tracking" width="100%"></td>
+  </tr>
+  <tr>
+    <th width="50%">Research briefing</th>
+    <th width="50%">Dark mode</th>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/briefing.png" alt="Formatted research briefing" width="100%"></td>
+    <td width="50%"><img src="assets/screenshots/today-dark.png" alt="Today in dark mode" width="100%"></td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="assets/screenshots/mobile-light.png" alt="CareerCore on mobile, light mode" width="250">
